@@ -21,17 +21,7 @@ project/
 
 ## How to Run
 
-### Easiest Way — Double Click
-1. Place `run.bat` in the same folder as `app.py`
-2. Double click `run.bat`
-3. The dashboard opens automatically at `http://localhost:8501`
-
-That's it — no terminal needed.
-
----
-
-### Manual Way — Terminal
-If you prefer to run it manually, open Command Prompt in the project folder and run:
+ open Command Prompt in the project folder and run:
 
 ```
 .\.venv\Scripts\activate
